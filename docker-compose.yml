@@ -1,0 +1,5 @@
+services:
+  php-bookstore:
+    build: .
+    ports:
+      - "8082:10000"
